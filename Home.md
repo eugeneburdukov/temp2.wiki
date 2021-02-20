@@ -1,1 +1,1 @@
-Welcome to the temp2 wiki!
+if flag - для допущения гипотезы
